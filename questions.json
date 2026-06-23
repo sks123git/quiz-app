@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "category": "Science",
+    "question": "What is the chemical symbol for water?",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "answer": "H2O"
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "category": "Science",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Jupiter"
+    ],
+    "answer": "Mars"
+  },
+  {
+    "id": 3,
+    "type": "text",
+    "category": "Science",
+    "question": "What gas do plants absorb during photosynthesis?",
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "id": 4,
+    "type": "number",
+    "category": "Science",
+    "question": "How many bones are there in an adult human body?",
+    "answer": 206
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "category": "Science",
+    "question": "What is the largest organ in the human body?",
+    "options": [
+      "Heart",
+      "Liver",
+      "Skin",
+      "Brain"
+    ],
+    "answer": "Skin"
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "category": "History",
+    "question": "Who was the first President of the United States?",
+    "options": [
+      "George Washington",
+      "Abraham Lincoln",
+      "John Adams",
+      "Thomas Jefferson"
+    ],
+    "answer": "George Washington"
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "category": "History",
+    "question": "In which year did World War II end?",
+    "options": [
+      "1943",
+      "1945",
+      "1947",
+      "1950"
+    ],
+    "answer": "1945"
+  },
+  {
+    "id": 8,
+    "type": "text",
+    "category": "History",
+    "question": "Which wall fell in 1989?",
+    "answer": "Berlin Wall"
+  },
+  {
+    "id": 9,
+    "type": "number",
+    "category": "History",
+    "question": "In which year did India gain independence?",
+    "answer": 1947
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "category": "History",
+    "question": "Who discovered America in 1492?",
+    "options": [
+      "Christopher Columbus",
+      "Marco Polo",
+      "Magellan",
+      "Vasco da Gama"
+    ],
+    "answer": "Christopher Columbus"
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "category": "Mathematics",
+    "question": "What is 12 × 8?",
+    "options": [
+      "84",
+      "96",
+      "108",
+      "112"
+    ],
+    "answer": "96"
+  },
+  {
+    "id": 12,
+    "type": "number",
+    "category": "Mathematics",
+    "question": "What is the square root of 144?",
+    "answer": 12
+  },
+  {
+    "id": 13,
+    "type": "number",
+    "category": "Mathematics",
+    "question": "What is 15% of 200?",
+    "answer": 30
+  },
+  {
+    "id": 14,
+    "type": "text",
+    "category": "Mathematics",
+    "question": "What is the name of a polygon with 8 sides?",
+    "answer": "Octagon"
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "category": "Mathematics",
+    "question": "What is the value of Pi rounded to two decimal places?",
+    "options": [
+      "3.12",
+      "3.14",
+      "3.16",
+      "3.18"
+    ],
+    "answer": "3.14"
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "category": "General Knowledge",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "answer": "Canberra"
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "category": "General Knowledge",
+    "question": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean"
+  },
+  {
+    "id": 18,
+    "type": "text",
+    "category": "General Knowledge",
+    "question": "What is the currency of Japan?",
+    "answer": "Yen"
+  },
+  {
+    "id": 19,
+    "type": "number",
+    "category": "General Knowledge",
+    "question": "How many continents are there on Earth?",
+    "answer": 7
+  },
+  {
+    "id": 20,
+    "type": "text",
+    "category": "General Knowledge",
+    "question": "What is the tallest mountain in the world?",
+    "answer": "Mount Everest"
+  }
+]
